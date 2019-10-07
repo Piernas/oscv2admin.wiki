@@ -14,3 +14,4 @@ This one is based on [Oscommerce CE Phoenix](https://github.com/gburton/CE-Phoen
 * Old style pages (like categories or orders) will be split up to make easier to work with them, as making the admin modular asks for separate pages for each purposal.
 * Some improvements will be made like the easier installation of languages and modules. See [Language installation](https://github.com/Piernas/oscv2admin/wiki/Language-installation) as an example.
 
+# **WARNING: This is a work in progress. Don't use the code on a live shop!!!!**
