@@ -20,9 +20,9 @@ Tis is the basic file structure for page setup modules
     ├── includes
     |   └── actions
     |       └── admin
-    |           └── 'page 1 action1'.php * These files contains the actions for each
-    |           └── 'page 1 action2'.php * button on 'page X'
-    |           └── 'page 2 action1'.php 
+    |           ├── 'page 1 action1'.php * These files contains the actions for each
+    |           ├── 'page 1 action2'.php * button on 'page X'
+    |           ├── 'page 2 action1'.php 
     |           └── ...
     |   └── languages
     |       └── ('language') This contains the buttons modules
