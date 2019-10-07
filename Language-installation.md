@@ -2,9 +2,9 @@ The new installation page for languages allows to add the language directly with
 
 ### # SAMPLE english.ini file:
 
-`[language]`
-`name = English`
-`code = en`
-`image = icon.gif`
-`directory = english`
-`sort_order = 1`
+    [language]
+    name = English
+    code = en
+    image = icon.gif
+    directory = english
+    sort_order = 1
