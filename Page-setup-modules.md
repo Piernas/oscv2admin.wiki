@@ -14,17 +14,21 @@ In this page you can decide what columns and actions will be shown in the langua
 
 The left part of the image shows the columns of the two tables in the languages page. You can choose the "installed" or the "uninstalled" table columns by clicking on the tab above. And some for the right part of the paghe, that contains the actions that will be shown.
 
-Tis is the basic file structure for page setup modules
+Tis is the basic file structure for page setup modules (note the Oscommerce CE actions class has been modified to allow admin actions)
 
 
     ├── _config.yml
     ├── includes
     |   └── actions
+    |       ├── shop *** The shop actions have been moved up to this directory
     |       └── admin
     |           ├── 'page 1 action1'.php * These files contains the actions for each
     |           ├── 'page 1 action2'.php * button on 'page X'
     |           ├── 'page 2 action1'.php 
     |           └── ...
+    |   └── includes
+    |       └── classes
+    |           └── actions.php *** This stock file has ben modified
     |   └── languages
     |       └── ('language') This contains the buttons modules
     |           └── pages
