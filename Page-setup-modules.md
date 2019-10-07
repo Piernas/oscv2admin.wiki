@@ -75,7 +75,7 @@ This is an example module for a button:
         }
 
         function get_javascript () {
-          // conatins javascript code if needed
+          // contains javascript code if needed
           $jScript = <<<EOD
       function JsAction(id){
        // We can call an action here, show a form....
