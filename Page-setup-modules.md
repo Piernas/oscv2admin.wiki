@@ -13,22 +13,28 @@ In this page you can decide what columns and actions will be shown in the langua
 
 The left part of the image shows the columns of the two tables in the languages page. You can choose the "installed" or the "uninstalled" table columns by clicking on the tab above. And some for the right part of the paghe, that contains the actions that will be shown.
 
-
-Asked 5 years, 11 months ago
-Active 2 months ago
-Viewed 141k times
-163
-
-I want to describe directory & file structures in some of my Jekyll blog posts, does Markdown provide a neat way of outputting such a thing?
-
-For example, you can see at this link on the Jekyll website that the directory & file structure is output on the page very neatly:
+Tis is the basic file structure for page setup modules
 
 
     ├── _config.yml
     ├── includes
+    |   └── actions
+    |       └── admin
+    |           └── 'page 1 action1'.php * These files contains the actions for each
+    |           └── 'page 1 action2'.php * button on 'page X'
+    |           └── 'page 2 action1'.php 
+    |           └── ...
+    |   └── languages
+    |       └── ('language') This contains the buttons modules
+    |           └── pages
+    |               ├── buttons * This contains the buttons modules language files
+    |               ├── columns * This contains the columns modules language files
+    |               ├── 'page 1 table'.php * These files contains the heading title
+    |               ├── 'page 2 table'.php *  for each table of page setup
+    |               └── ...
     |   └── pages
-    |       ├── buttons * This contains the buttons modules
-    |       ├── columns * This contains the columns modules
-    |   └── on-simplicity-in-technology.markdown
+            ├── buttons * This contains the buttons modules
+            └── columns * This contains the columns modules
+
 
 
