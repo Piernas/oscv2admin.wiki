@@ -8,8 +8,8 @@ This one is based on [Oscommerce CE Phoenix](https://github.com/gburton/CE-Phoen
 * FontAwesome has been used to replace all of those bitmaps still in use.
 * A new responsive nabvar and a sidebar has been added for responsiveness. I'm not quite happy with the old menu handling routines so I may revisit them at a later point, to optimize it and allow menu custom sorting, for example.
 * Newest additions to the shop core will be added to admin, like templates, sitewide hooks or actions.
-* I want to add some features that makes oscommerce admin more modern and friendly, allowing easier installation of modules without changing core code.
-* Almost all of the pages will be redone for adding modularity and flexibility to them. see [New buttons for actions](https://github.com/Piernas/oscv2admin/wiki/Action-buttons-and-changing-sort-order,-width-and-status) and [Language installation](https://github.com/Piernas/oscv2admin/wiki/Language-installation) as an example.
+* I want to add some features that makes oscommerce admin more modern and friendly, allowing easier and cleaner installation of modules without changing core code.
+* Almost all of the pages will be redone for adding modularity and flexibility to them. see [New buttons for actions](https://github.com/Piernas/oscv2admin/wiki/Action-buttons-and-changing-sort-order,-width-and-status), [Page setup modules](https://github.com/Piernas/oscv2admin/wiki/Page-setup-modules) and [Language installation](https://github.com/Piernas/oscv2admin/wiki/Language-installation) as an example.
 * Many new classes will be added for the most used data (like categories, products, customers) that will allow coders to save time and make simpler code.
 * Old style pages (like categories or orders) will be split up to make easier to work with them, as making the admin modular asks for separate pages for each purposal.
 * Some improvements will be made like the easier installation of languages and modules.
