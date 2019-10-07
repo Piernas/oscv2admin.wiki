@@ -6,6 +6,7 @@ An example of the first ones is the language page setup. It shows tabular data t
 
 In the above example we can see English and Spanish languages are installed and german files are present but currently uninstalled. The tables displays several columns containing data for each language in rows. There is an "actions" column on the right of each table containing icon buttons that triggers actions for each language (in this case the star represents the default language and the bin can is used for deleting the language. For German there is a plus icon for installing it. 
 
+### Configure page setup
 Now you can notice a gear icon on the top rigt. This button loads the following setup page:
 ![page_setup](https://user-images.githubusercontent.com/8008804/66302373-1b0f5080-e8f9-11e9-9db4-2f245006b4d9.jpg)
 
