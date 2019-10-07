@@ -8,3 +8,6 @@ The new installation page for languages allows to add the language directly with
     image = icon.gif
     directory = english
     sort_order = 1
+
+Sort order doesn't seem to be necessary so corresponding buttons were not added. 
+There's still a need to add an option to change language id in the languages table in case you will import data from a previous install, so the language ids match the existing data.
