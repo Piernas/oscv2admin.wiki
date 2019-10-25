@@ -17,7 +17,6 @@ The left part of the image shows the columns of the two tables in the languages 
 Tis is the basic file structure for page setup modules (note the Oscommerce CE actions class has been modified to allow admin actions)
 
 
-    ├── _config.yml
     ├── includes
     |   └── actions
     |       ├── shop *** The shop actions have been moved up to this directory
